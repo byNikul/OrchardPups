@@ -16,11 +16,11 @@ const LITTERS = [
         price: "$2100 + tax ($300 due at reservation)",
         puppies: [
             { name: "Boo", gender: "Boy", status: "Reserved by Kristy" },
-            { name: "Frankie", gender: "Boy", status: "Available" },
+            { name: "Frankie", gender: "Boy", status: "Reserved" },
             { name: "Coraline", gender: "Girl", status: "Reserved by Christine" },
             { name: "Lucy", gender: "Girl", status: "Available" },
             { name: "Wednesday", gender: "Girl", status: "Available" },
-            { name: "Mortishia", gender: "Girl", status: "Available" },
+            { name: "Mortishia", gender: "Girl", status: "Reserved" },
             { name: "Jack", gender: "Boy", status: "Found Family" }
         ],
         thumbnail: "assets/Listings/SpookyNights/theboys1.png",
@@ -135,7 +135,21 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/FestivalOfLights/holly3.png", label: "Holly (Girl)" },
             { type: "image", src: "assets/Listings/FestivalOfLights/holly4.png", label: "Holly (Girl)" },
             { type: "image", src: "assets/Listings/FestivalOfLights/jack3.png", label: "Jack (Boy)" },
-            { type: "image", src: "assets/Listings/FestivalOfLights/jack4.png", label: "Jack (Boy)" }
+            { type: "image", src: "assets/Listings/FestivalOfLights/jack4.png", label: "Jack (Boy)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/bella1.mp4", label: "Bella (Girl)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/bella5.png", label: "Bella (Girl)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/clara1.mp4", label: "Clara (Girl)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/clara5.png", label: "Clara (Girl)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/dolly1.mp4", label: "Dolly (Girl)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/dolly5.png", label: "Dolly (Girl)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/felix1.mp4", label: "Felix (Boy)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/felix5.png", label: "Felix (Boy)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/gram1.mp4", label: "Gram (Boy)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/gram5.png", label: "Gram (Boy)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/holly1.mp4", label: "Holly (Girl)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/holly5.png", label: "Holly (Girl)" },
+            { type: "video", src: "assets/Listings/FestivalOfLights/jack1.mp4", label: "Jack (Boy)" },
+            { type: "image", src: "assets/Listings/FestivalOfLights/jack5.png", label: "Jack (Boy)" }
         ],
         updates: []
     },
@@ -159,7 +173,7 @@ const LITTERS = [
             { name: "Alvin", gender: "Boy", status: "Reserved by Anwar" },
             { name: "Sammy", gender: "Boy", status: "Available" }
         ],
-        thumbnail: "assets/Listings/BestFriends/thumbnail.png",
+        thumbnail: "assets/Listings/BestFriends/bestfriends4.png",
         media: [
             { type: "image", src: "assets/Listings/BestFriends/alvin1.png", label: "Alvin (Boy)" },
             { type: "image", src: "assets/Listings/BestFriends/alvin2.png", label: "Alvin (Boy)" },
@@ -216,7 +230,24 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/BestFriends/pebbles4.png", label: "Pebbles (Girl)" },
             { type: "video", src: "assets/Listings/BestFriends/sammy2.mp4", label: "Sammy (Boy)" },
             { type: "image", src: "assets/Listings/BestFriends/sammy4.png", label: "Sammy (Boy)" },
-            { type: "image", src: "assets/Listings/BestFriends/sammy5.png", label: "Sammy (Boy)" }
+            { type: "image", src: "assets/Listings/BestFriends/sammy5.png", label: "Sammy (Boy)" },
+            { type: "video", src: "assets/Listings/BestFriends/alvin3.mp4", label: "Alvin (Boy)" },
+            { type: "image", src: "assets/Listings/BestFriends/alvin8.png", label: "Alvin (Boy)" },
+            { type: "video", src: "assets/Listings/BestFriends/bestfriends1.mp4", label: "Best Friends Litter" },
+            { type: "image", src: "assets/Listings/BestFriends/bestfriends3.png", label: "Best Friends Litter" },
+            { type: "image", src: "assets/Listings/BestFriends/bestfriends4.png", label: "Best Friends Litter" },
+            { type: "video", src: "assets/Listings/BestFriends/darla3.mp4", label: "Darla (Girl)" },
+            { type: "image", src: "assets/Listings/BestFriends/darla6.png", label: "Darla (Girl)" },
+            { type: "video", src: "assets/Listings/BestFriends/gracie3.mp4", label: "Gracie (Girl)" },
+            { type: "image", src: "assets/Listings/BestFriends/gracie5.png", label: "Gracie (Girl)" },
+            { type: "video", src: "assets/Listings/BestFriends/jenny3.mp4", label: "Jenny (Girl)" },
+            { type: "image", src: "assets/Listings/BestFriends/jenny6.png", label: "Jenny (Girl)" },
+            { type: "video", src: "assets/Listings/BestFriends/peaches3.mp4", label: "Peaches (Girl)" },
+            { type: "image", src: "assets/Listings/BestFriends/peaches7.png", label: "Peaches (Girl)" },
+            { type: "video", src: "assets/Listings/BestFriends/pebbles3.mp4", label: "Pebbles (Girl)" },
+            { type: "image", src: "assets/Listings/BestFriends/pebbles5.png", label: "Pebbles (Girl)" },
+            { type: "video", src: "assets/Listings/BestFriends/sammy3.mp4", label: "Sammy (Boy)" },
+            { type: "image", src: "assets/Listings/BestFriends/sammy6.png", label: "Sammy (Boy)" }
         ],
         updates: []
     },
@@ -235,7 +266,7 @@ const LITTERS = [
             { name: "Frosty", gender: "Boy", status: "reserved by Vanessa" },
             { name: "Holly", gender: "Girl", status: "Available" },
             { name: "Noel", gender: "Girl", status: "Available" },
-            { name: "Star", gender: "Girl", status: "Available" },
+            { name: "Star", gender: "Girl", status: "reserved by Kristinia" },
             { name: "Virginia", gender: "Girl", status: "Available" },
             { name: "Elsa", gender: "Girl", status: "Available" }
         ],
@@ -260,7 +291,19 @@ const LITTERS = [
             { type: "video", src: "assets/Listings/SilentNight/holly1.mp4", label: "Holly (Girl)" },
             { type: "video", src: "assets/Listings/SilentNight/noel1.mp4", label: "Noel (Girl)" },
             { type: "video", src: "assets/Listings/SilentNight/star1.mp4", label: "Star (Girl)" },
-            { type: "video", src: "assets/Listings/SilentNight/virginia1.mp4", label: "Virginia (Girl)" }
+            { type: "video", src: "assets/Listings/SilentNight/virginia1.mp4", label: "Virginia (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/elsa2.mp4", label: "Elsa (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/elsa3.png", label: "Elsa (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/frosty2.mp4", label: "Frosty (Boy)" },
+            { type: "image", src: "assets/Listings/SilentNight/frosty2.png", label: "Frosty (Boy)" },
+            { type: "image", src: "assets/Listings/SilentNight/frosty3.png", label: "Frosty (Boy)" },
+            { type: "video", src: "assets/Listings/SilentNight/holly2.mp4", label: "Holly (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/noel2.mp4", label: "Noel (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/noel3.png", label: "Noel (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/star2.mp4", label: "Star (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/star2.png", label: "Star (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/virginia2.mp4", label: "Virginia (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/virginia3.png", label: "Virginia (Girl)" }
         ],
         updates: [
             { date: "October 17, 2026", text: "Silent Night Litter has arrived!" },
@@ -274,7 +317,7 @@ const LITTERS = [
         dob: "October 13, 2026",
         readyToGoDate: "December 9, 2026",
         mom: { name: "Patience", breed: "Mini Poodle", weight: "9lbs" },
-        dad: { name: "Mack Ray", breed: "Mini Poodle", weight: "12lbs" },
+        dad: { name: "Luke D2", breed: "Mini Poodle", weight: "12lbs" },
         breed: "Mini Poodle",
         description: "<strong>Sugar + Spice — Purebred Miniature Poodles</strong><br><br>Welcome our adorable Sugar + Spice litter from Orchard Pups, born on October 13, 2026! These purebred Miniature Poodles are as sweet as can be and ready to find their forever families.<br><br>Miniature Poodles are widely celebrated for their deeply affectionate, people-oriented nature. While often recognized for their intelligence and low-shedding coats, it is their loving disposition that truly captures the hearts of their owners.<br><br>These dogs form extraordinarily strong bonds with their human families. They thrive on companionship, actively seeking out cuddles, lap time, and shared activities. Miniature Poodles possess a remarkable emotional sensitivity; they are remarkably attuned to their owners' moods, often offering gentle comfort or playful enthusiasm precisely when it is needed most.<br><br>Their loving nature shines through in their eager-to-please attitude and friendly demeanor toward children, adults, and other pets. Rather than being distant or overly independent, a Mini Poodle prefers to be an involved member of the household, following loved ones from room to room. Their blend of warmth, loyalty, and joyful spirit makes them exceptionally tender and devoted lifelong companions.",
         price: "$1600 + tax ($300 due at reservation)",
@@ -288,7 +331,7 @@ const LITTERS = [
             { name: "Beans", gender: "Boy", status: "Available" },
             { name: "Oliver", gender: "Boy", status: "Available" }
         ],
-        thumbnail: "assets/Listings/SugarSpice/jenny1.png",
+        thumbnail: "assets/Listings/SugarSpice/sugarandspice.png",
         media: [
             { type: "image", src: "assets/Listings/SugarSpice/beans1.png", label: "Beans (Boy)" },
             { type: "image", src: "assets/Listings/SugarSpice/beans2.png", label: "Beans (Boy)" },
@@ -304,7 +347,56 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/SugarSpice/sweetheart2.png", label: "Sweetheart (Girl)" },
             { type: "image", src: "assets/Listings/SugarSpice/tulip1.png", label: "Tulip (Girl)" },
             { type: "image", src: "assets/Listings/SugarSpice/tulip2.png", label: "Tulip (Girl)" },
-            { type: "image", src: "assets/Listings/SugarSpice/williw1.png", label: "Sugar + Spice Litter" }
+            { type: "image", src: "assets/Listings/SugarSpice/williw1.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/beans3.png", label: "Beans (Boy)" },
+            { type: "image", src: "assets/Listings/SugarSpice/harry3.png", label: "Harry (Boy)" },
+            { type: "image", src: "assets/Listings/SugarSpice/harry4.png", label: "Harry (Boy)" },
+            { type: "image", src: "assets/Listings/SugarSpice/oliver3.png", label: "Oliver (Boy)" },
+            { type: "image", src: "assets/Listings/SugarSpice/sally3.png", label: "Sally (Girl)" },
+            { type: "image", src: "assets/Listings/SugarSpice/santa1.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/santa2.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/sugarandspice.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/sweetheart3.png", label: "Sweetheart (Girl)" },
+            { type: "image", src: "assets/Listings/SugarSpice/theboys1.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/thegirls1.png", label: "Sugar + Spice Litter" },
+            { type: "image", src: "assets/Listings/SugarSpice/tulip3.png", label: "Tulip (Girl)" },
+            { type: "image", src: "assets/Listings/SugarSpice/tulip4.png", label: "Tulip (Girl)" },
+            { type: "image", src: "assets/Listings/SugarSpice/willie.png", label: "Willie (Boy)" }
+        ],
+        updates: []
+    },
+
+    {
+        id: "baby-its-cold-outside-2026",
+        litterName: "Baby It's Cold Outside",
+        dob: "October 16, 2026",
+        readyToGoDate: "December 11, 2026",
+        mom: { name: "Anna", breed: "Cavapoo", weight: "15lbs" },
+        dad: { name: "Res", breed: "Mini Poodle", weight: "10lbs" },
+        breed: "F1B Cavapoo",
+        description: "<strong>Baby It's Cold Outside - F1B Cavapoos</strong><br><br>Cavapoos—a delightful cross between a Cavalier King Charles Spaniel and a Poodle—make exceptionally wonderful family pets, combining the best traits of both parent breeds into one affectionate, intelligent package. Known for their gentle and loving temperament, Cavapoos thrive on human companionship and form deep bonds with children and adults alike.<br><br>Their playful yet gentle nature makes them fantastic playmates for kids, while their adaptable size fits comfortably into almost any home environment, from apartments to spacious houses. Furthermore, Cavapoos are celebrated for their high intelligence and eager-to-please attitude, which translates to a smooth training process for first-time dog owners. Because they inherit a low-shedding coat from their Poodle heritage, they are often a wonderful option for families concerned about allergies. Ultimately, these sweet-natured, joyful little companions bring endless warmth, laughter, and unconditional love, turning every house into a cozy, welcoming home.<br><br><em>* Reservation pickup: Can be held until 12/22.</em>",
+        price: "$2000 + tax ($300 due at reservation)",
+        puppies: [
+            { name: "Nick", gender: "Boy", status: "Available" },
+            { name: "Jasper", gender: "Boy", status: "Available" },
+            { name: "Denver", gender: "Boy", status: "Available" },
+            { name: "Ember", gender: "Girl", status: "Available" },
+            { name: "Lucia", gender: "Girl", status: "Available" }
+        ],
+        thumbnail: "assets/Listings/BabyItsColdOutside/thumbnail.png",
+        media: [
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/babyitscoldoutside.png", label: "Baby, It's Cold Outside Litter" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/denver1.png", label: "Denver (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/denver2.png", label: "Denver (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/ember.png", label: "Ember (Girl)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/ember2.png", label: "Ember (Girl)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/jasper1.png", label: "Jasper (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/jasper2.png", label: "Jasper (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/lucia1.png", label: "Lucia (Girl)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/lucia2.png", label: "Lucia (Girl)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/nick1.png", label: "Nick (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/nick2.png", label: "Nick (Boy)" },
+            { type: "image", src: "assets/Listings/BabyItsColdOutside/thumbnail.png", label: "Baby It's Cold Outside Litter" }
         ],
         updates: []
     }
@@ -427,5 +519,6 @@ const HAPPY_TAILS = [
         message: "My son is a diabetic. He had a severe seizure and our standard Goldendoodle Luffy...signaled. He has had no training, prior to this event...He has now had alert training and is a certified seizure alert dog...Unfortunately my son had a large seizure and Luffy alerted and we were able to get him to the hospital. Luffy stayed by his side...and alerted before the machines did...Luffy is our perfect pup , we love him so much ."
     }
 ];
+
 
 
