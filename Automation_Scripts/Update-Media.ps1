@@ -13,7 +13,8 @@ if ($MyInvocation.MyCommand.Path) {
     }
 }
 
-$dataFile = Join-Path $PWD "data.js"
+$projectRoot = if ($PSScriptRoot) { Split-Path -Parent $PSScriptRoot } else { $PWD }
+$dataFile = Join-Path $projectRoot "data.js"
 $content = Get-Content $dataFile -Raw
 
 # Matches a litter object block: Starts with 4 spaces and a brace, ends with 4 spaces and a brace (with optional comma)
@@ -60,7 +61,7 @@ foreach ($match in $regexMatches) {
             }
         }
         
-        $dirPath = Join-Path $PWD "assets\Listings\$dirName"
+        $dirPath = Join-Path $projectRoot "assets\Listings\$dirName"
         
         # 2. Extract Puppies for Labeling
         $puppies = @()
@@ -124,25 +125,22 @@ foreach ($match in $regexMatches) {
                     $mediaContent = $mediaBlockMatch.Groups[1].Value
                     $newMediaContent = ""
                     
+                    $nl = if ($content -match "`r`n") { "`r`n" } else { "`n" }
+                    
                     if ($mediaContent.Trim() -eq "") {
                         # Empty array case: media: []
-                        $newMediaContent = "`r`n" + ($addedLines -join ",`r`n") + "`r`n        "
+                        $newMediaContent = "$nl" + ($addedLines -join ",$nl") + "$nl        "
                     } else {
-                        # Existing array case: append to end
-                        # Trim trailing whitespace from existing media content
-                        $mediaContent = $mediaContent.TrimEnd()
-                        # Ensure the last entry ends with a comma
-                        if (-not $mediaContent.EndsWith(",")) {
-                            $mediaContent = $mediaContent + ","
-                        }
-                        $newMediaContent = $mediaContent + "`r`n" + ($addedLines -join ",`r`n") + "`r`n        "
+                        # Existing array case: prepend new entries to top (newest media at top, older entries slide down)
+                        $trimmedExisting = $mediaContent.TrimStart().TrimEnd()
+                        $newMediaContent = "$nl" + ($addedLines -join ",$nl") + ",$nl            " + $trimmedExisting + "$nl        "
                     }
                     
                     $newMediaBlock = "media: [" + $newMediaContent + "]"
                     
                     if ($DryRun) {
                         foreach ($line in $addedLines) {
-                            Write-Host "  [DRY RUN] Would add: $line" -ForegroundColor Cyan
+                            Write-Host "  [DRY RUN] Would add to top: $line" -ForegroundColor Cyan
                         }
                     } else {
                         $oldBlock = $block

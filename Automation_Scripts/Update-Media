@@ -7,7 +7,7 @@ This script automatically scans your litter folders and safely adds any newly dr
 * If it finds any files that are missing from `data.js`, it will:
    * Figure out if it's an image or a video.
    * Auto-generate the label by searching for a puppy name in the filename (e.g., `wendy1.png` becomes `Wendy (Girl)`).
-   * Safely append all the new files into `data.js`.
+   * Safely adds all the new files to the top of the media list in `data.js` (so newest media appears first).
 
 ---
 
