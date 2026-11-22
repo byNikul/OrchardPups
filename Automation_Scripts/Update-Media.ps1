@@ -4,8 +4,8 @@ param(
 
 # Self-bypass: if execution policy blocks us, re-launch with Bypass
 if ($MyInvocation.MyCommand.Path) {
-    $policy = Get-ExecutionPolicy -Scope Process
-    if ($policy -eq 'Restricted' -or $policy -eq 'AllSigned') {
+    $policy = Get-ExecutionPolicy
+    if ($policy -ne 'Bypass' -and $policy -ne 'Unrestricted') {
         $bypassArgs = @('-ExecutionPolicy', 'Bypass', '-File', $MyInvocation.MyCommand.Path)
         if ($DryRun) { $bypassArgs += '-DryRun' }
         Start-Process powershell -ArgumentList $bypassArgs -NoNewWindow -Wait
@@ -50,18 +50,43 @@ foreach ($match in $regexMatches) {
         $thumbMatch = [regex]::Match($block, 'thumbnail:\s*"assets/Listings/([^/"]+)/')
         if ($thumbMatch.Success) {
             $dirName = $thumbMatch.Groups[1].Value
-        } else {
+        }
+        else {
             # Check existing media
             $mediaPathMatch = [regex]::Match($block, 'src:\s*"assets/Listings/([^/"]+)/')
             if ($mediaPathMatch.Success) {
                 $dirName = $mediaPathMatch.Groups[1].Value
-            } else {
+            }
+            else {
                 # Fallback to stripped litter name
                 $dirName = $litterName -replace '[^a-zA-Z0-9]', ''
             }
         }
         
         $dirPath = Join-Path $projectRoot "assets\Listings\$dirName"
+        
+        # Fallback folder detection if not found
+        if (-not (Test-Path $dirPath)) {
+            $fallbackDir = $litterName -replace '[^a-zA-Z0-9]', ''
+            $fallbackPath = Join-Path $projectRoot "assets\Listings\$fallbackDir"
+            if (Test-Path $fallbackPath) {
+                $dirName = $fallbackDir
+                $dirPath = $fallbackPath
+            }
+            else {
+                $listingsPath = Join-Path $projectRoot "assets\Listings"
+                if (Test-Path $listingsPath) {
+                    $coreName = ($fallbackDir -replace 'Litter$', '').ToLower()
+                    $matched = Get-ChildItem -Path $listingsPath -Directory | Where-Object {
+                        $_.Name.ToLower().Contains($coreName) -or $coreName.Contains($_.Name.ToLower())
+                    } | Select-Object -First 1
+                    if ($matched) {
+                        $dirName = $matched.Name
+                        $dirPath = $matched.FullName
+                    }
+                }
+            }
+        }
         
         # 2. Extract Puppies for Labeling
         $puppies = @()
@@ -71,7 +96,7 @@ foreach ($match in $regexMatches) {
             $pupMatches = [regex]::Matches($puppiesText, 'name:\s*"([^"]+)".*?gender:\s*"([^"]+)"')
             foreach ($pMatch in $pupMatches) {
                 $puppies += @{
-                    Name = $pMatch.Groups[1].Value
+                    Name   = $pMatch.Groups[1].Value
                     Gender = $pMatch.Groups[2].Value
                 }
             }
@@ -130,7 +155,8 @@ foreach ($match in $regexMatches) {
                     if ($mediaContent.Trim() -eq "") {
                         # Empty array case: media: []
                         $newMediaContent = "$nl" + ($addedLines -join ",$nl") + "$nl        "
-                    } else {
+                    }
+                    else {
                         # Existing array case: prepend new entries to top (newest media at top, older entries slide down)
                         $trimmedExisting = $mediaContent.TrimStart().TrimEnd()
                         $newMediaContent = "$nl" + ($addedLines -join ",$nl") + ",$nl            " + $trimmedExisting + "$nl        "
@@ -142,7 +168,8 @@ foreach ($match in $regexMatches) {
                         foreach ($line in $addedLines) {
                             Write-Host "  [DRY RUN] Would add to top: $line" -ForegroundColor Cyan
                         }
-                    } else {
+                    }
+                    else {
                         $oldBlock = $block
                         # Escape regex characters in the old media block string to replace it
                         $oldMediaPattern = [regex]::Escape($mediaBlockMatch.Value)
@@ -163,9 +190,11 @@ Write-Host "`n========================================="
 if (-not $DryRun -and $totalAdded -gt 0) {
     Set-Content $dataFile -Value $newContent
     Write-Host "Finished! Updated $dataFile (Added $totalAdded media entries)" -ForegroundColor Green
-} elseif (-not $DryRun) {
+}
+elseif (-not $DryRun) {
     Write-Host "Finished! No new media files found. No changes made." -ForegroundColor Green
-} else {
+}
+else {
     Write-Host "Finished Dry Run." -ForegroundColor Cyan
 }
 Write-Host "========================================="

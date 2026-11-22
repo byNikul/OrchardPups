@@ -334,7 +334,6 @@ const LITTERS = [
             { type: "video", src: "assets/Listings/SilentNight/virginia3.mp4", label: "Virginia (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/virginia4.png", label: "Virginia (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/virginia5.png", label: "Virginia (Girl)" },
-            { type: "image", src: "assets/Listings/SilentNight/thumbnail.png", label: "Silent Night Litter" },
             { type: "image", src: "assets/Listings/SilentNight/frosty1.png", label: "Frosty (Boy)" },
             { type: "image", src: "assets/Listings/SilentNight/holly1.png", label: "Holly (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/holly2.png", label: "Holly (Girl)" },
@@ -346,8 +345,6 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/SilentNight/virginia2.png", label: "Virginia (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/elsa1.png", label: "Elsa (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/elsa2.png", label: "Elsa (Girl)" },
-            { type: "image", src: "assets/Listings/SilentNight/bella1.png", label: "Silent Night Litter" },
-            { type: "image", src: "assets/Listings/SilentNight/bella2.png", label: "Silent Night Litter" },
             { type: "video", src: "assets/Listings/SilentNight/elsa1.mp4", label: "Elsa (Girl)" },
             { type: "video", src: "assets/Listings/SilentNight/frosty1.mp4", label: "Frosty (Boy)" },
             { type: "video", src: "assets/Listings/SilentNight/holly1.mp4", label: "Holly (Girl)" },
@@ -528,8 +525,21 @@ const LITTERS = [
             { name: "Grace", gender: "Girl", status: "Available" },
             { name: "Hope", gender: "Girl", status: "Available" }
         ],
-        thumbnail: "assets/Listings/RedValvetLitter/redvalvet1.png",
-        media: [],
+        thumbnail: "assets/Listings/RedValvet/redvalvet1.png",
+        media: [
+            { type: "image", src: "assets/Listings/RedValvet/clark1.png", label: "Clark (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/clark2.png", label: "Clark (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/davie1.png", label: "Davie (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/davie2.png", label: "Davie (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/grace1.png", label: "Grace (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/grace2.png", label: "Grace (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/hope1.png", label: "Hope (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/hope2.png", label: "Hope (Girl)" },
+            { type: "video", src: "assets/Listings/RedValvet/redvalvet1.mp4", label: "Red Velvet Litter" },
+            { type: "image", src: "assets/Listings/RedValvet/redvalvet1.png", label: "Red Velvet Litter" },
+            { type: "image", src: "assets/Listings/RedValvet/rochet1.png", label: "Rochet (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/rochet2.png", label: "Rochet (Boy)" }
+        ],
         updates: []
     }
 ];
@@ -651,6 +661,7 @@ const HAPPY_TAILS = [
         message: "My son is a diabetic. He had a severe seizure and our standard Goldendoodle Luffy...signaled. He has had no training, prior to this event...He has now had alert training and is a certified seizure alert dog...Unfortunately my son had a large seizure and Luffy alerted and we were able to get him to the hospital. Luffy stayed by his side...and alerted before the machines did...Luffy is our perfect pup , we love him so much ."
     }
 ];
+
 
 
 
