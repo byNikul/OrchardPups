@@ -15,12 +15,12 @@ const LITTERS = [
         description: "<strong>The Gentle Giant in a Smaller Package</strong><br><br>The Mini Goldendoodle is a remarkable breed, perfectly blending the friendly, intelligent nature of the Golden Retriever with the hypoallergenic, curly coat of the Poodle. Possessing a gentle, affectionate temperament, they are quick to learn and eager to please, making them an ideal companion for families, seniors, and first-time dog owners alike. While they require regular grooming to maintain their beautiful coats, their low-shedding qualities are a significant benefit for those with allergies. They have an inherent need for companionship and thrive on human interaction, making them truly devoted and loving family members.<br><br>Beyond their intelligence and sociability, Mini Goldendoodles possess an intuitive and sensitive nature, often attuning themselves to the emotions of their owners. This emotional intelligence, combined with their playful spirit and soft, cuddly appearance, makes them exceptional snuggle partners. Their moderate energy levels mean they are just as content enjoying a calm afternoon indoors as they are going for a brisk walk or playing a game of fetch in the park. They are adaptable to various living environments, from cozy apartments to spacious homes with yards.<br><br>We can arrange Delay pick up until 12/15/26",
         price: "$2200 + tax ($300 due at reservation)",
         puppies: [
-            { name: "Holly", gender: "Girl", status: "Available" },
-            { name: "Bella", gender: "Girl", status: "Available" },
+            { name: "Holly", gender: "Girl", status: "Found her forever home" },
+            { name: "Bella", gender: "Girl", status: "Reserved by Clinton" },
             { name: "Clara", gender: "Girl", status: "Available" },
             { name: "Dolly", gender: "Girl", status: "Available" },
             { name: "Jack", gender: "Boy", status: "Reserved by Lia" },
-            { name: "Felix", gender: "Boy", status: "Available" }
+            { name: "Felix", gender: "Boy", status: "Found his forever home" }
         ],
         thumbnail: "assets/Listings/FestivalOfLights/jack1.png",
         media: [
@@ -122,6 +122,16 @@ const LITTERS = [
         ],
         thumbnail: "assets/Listings/SilentNight/star1.png",
         media: [
+            { type: "video", src: "assets/Listings/SilentNight/elsa5.mp4", label: "Elsa (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/elsa8.png", label: "Elsa (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/frosty7.png", label: "Frosty (Boy)" },
+            { type: "video", src: "assets/Listings/SilentNight/holly5.mp4", label: "Holly (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/holly6.png", label: "Holly (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/noel5.mp4", label: "Noel (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/noel7.png", label: "Noel (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/star6.png", label: "Star (Girl)" },
+            { type: "video", src: "assets/Listings/SilentNight/virginia5.mp4", label: "Virginia (Girl)" },
+            { type: "image", src: "assets/Listings/SilentNight/virginia7.png", label: "Virginia (Girl)" },
             { type: "video", src: "assets/Listings/SilentNight/elsa4.mp4", label: "Elsa (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/elsa6.png", label: "Elsa (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/elsa7.png", label: "Elsa (Girl)" },
@@ -199,7 +209,7 @@ const LITTERS = [
         price: "$1600 + tax ($300 due at reservation)",
         puppies: [
             { name: "Willie", gender: "Boy", status: "Available" },
-            { name: "Sweetheart", gender: "Girl", status: "Available" },
+            { name: "Sweetheart", gender: "Girl", status: "reserved by Jared" },
             { name: "Jenny", gender: "Girl", status: "Available" },
             { name: "Tulip", gender: "Girl", status: "Available" },
             { name: "Harry", gender: "Boy", status: "Available" },
@@ -362,6 +372,15 @@ const LITTERS = [
         ],
         thumbnail: "assets/Listings/RedValvet/redvalvet1.png",
         media: [
+            { type: "image", src: "assets/Listings/RedValvet/clark4.png", label: "Clark (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/clark5.png", label: "Clark (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/davie4.png", label: "Davie (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/grace4.png", label: "Grace (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/grace5.png", label: "Grace (Girl)" },
+            { type: "video", src: "assets/Listings/RedValvet/hope2.mp4", label: "Hope (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/hope4.png", label: "Hope (Girl)" },
+            { type: "image", src: "assets/Listings/RedValvet/rocket4.png", label: "rocket (Boy)" },
+            { type: "image", src: "assets/Listings/RedValvet/rocket5.png", label: "rocket (Boy)" },
             { type: "video", src: "assets/Listings/RedValvet/clark1.mp4", label: "Clark (Boy)" },
             { type: "image", src: "assets/Listings/RedValvet/clark3.png", label: "Clark (Boy)" },
             { type: "video", src: "assets/Listings/RedValvet/davie1.mp4", label: "Davie (Boy)" },
@@ -384,6 +403,88 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/RedValvet/redvalvet1.png", label: "Red Velvet Litter" },
             { type: "image", src: "assets/Listings/RedValvet/rocket1.png", label: "rocket (Boy)" },
             { type: "image", src: "assets/Listings/RedValvet/rocket2.png", label: "rocket (Boy)" }
+        ],
+        updates: []
+    },
+
+    {
+        id: "up-on-the-rooftop-2026",
+        litterName: "Up On The Rooftop",
+        dob: "October 25, 2026",
+        readyToGoDate: "December 19, 2026",
+        mom: { name: "Jewles", breed: "Mini Poodle", weight: "8lbs" },
+        dad: { name: "Sampson", breed: "King Charles Cavalier", weight: "12lbs" },
+        breed: "F1 Cavapoo",
+        description: "<strong>Up On The Rooftop — F1 Cavapoos</strong><br><br>These beautiful babies have a very gentle, happy nature and will go home with a vet exam, age-appropriate shots, deworming, and a microchip.<br><br>First-generation Cavapoos—the direct cross between a Cavalier King Charles Spaniel and a Poodle—capture the magic of hybrid vigor at its finest. They blend the Cavalier’s soulful, affectionate nature with the Poodle’s sharp intelligence, creating a companion that is deeply empathetic and remarkably easy to train. Their soft, wavy, low-shedding coats feel like spun silk and suit many allergy-sensitive homes. Adaptable to both lively family play and quiet apartment living, an F1 Cavapoo thrives simply by being near you. With expressive, teddy-bear eyes and an endlessly joyful spirit, they offer unwavering loyalty wrapped in an irresistibly cuddly package.<br><br><em>* Note: Linus features a unique phantom coat.</em>",
+        price: "$1950 + tax ($300 due at reservation)",
+        puppies: [
+            { name: "Linus", gender: "Boy", status: "Available" },
+            { name: "Dasher", gender: "Boy", status: "Available" },
+            { name: "Cookie", gender: "Girl", status: "Available" }
+        ],
+        thumbnail: "assets/Listings/UpOnTheRooftop/thumbnail.png",
+        media: [
+            { type: "video", src: "assets/Listings/UpOnTheRooftop/cookie1.mp4", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie1.png", label: "Cookie (Girl)" },
+            { type: "video", src: "assets/Listings/UpOnTheRooftop/cookie2.mp4", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie2.png", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie3.png", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie4.png", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie5.png", label: "Cookie (Girl)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/cookie6.png", label: "Cookie (Girl)" },
+            { type: "video", src: "assets/Listings/UpOnTheRooftop/dasher1.mp4", label: "Dasher (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/dasher1.png", label: "Dasher (Boy)" },
+            { type: "video", src: "assets/Listings/UpOnTheRooftop/dasher2.mp4", label: "Dasher (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/dasher2.png", label: "Dasher (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/dasher3.png", label: "Dasher (Boy)" },
+            { type: "video", src: "assets/Listings/UpOnTheRooftop/linus1.mp4", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/linus1.png", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/linus2.png", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/linus3.png", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/linus4.png", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/linus5.png", label: "Linus (Boy)" },
+            { type: "image", src: "assets/Listings/UpOnTheRooftop/thumbnail.png", label: "Up On The Rooftop Litter" }
+        ],
+        updates: []
+    },
+
+    {
+        id: "its-a-wonderful-life-2026",
+        litterName: "It's a Wonderful Life",
+        dob: "October 28, 2026",
+        readyToGoDate: "December 23, 2026",
+        mom: { name: "Betsy", breed: "Bernedoodle", weight: "8lbs" },
+        dad: { name: "Pluto", breed: "Mini Poodle", weight: "15lbs" },
+        breed: "F1BB Mini Bernedoodle",
+        description: "<strong>It's a Wonderful Life — F1BB Mini Bernedoodles</strong><br><br>F1BB Mini Bernedoodle puppies—created by breeding an F1B Bernedoodle back to a Miniature Poodle—offer the ultimate blend of teddy-bear charm, compact size, and allergy-friendly genetics. With roughly 87.5% Poodle heritage, they boast ultra-low-shedding, plush, curly-to-wavy coats that make them a dream choice for allergy-sensitive households.<br><br>Don’t let the higher Poodle percentage fool you into thinking they lack that beloved Bernese Mountain Dog personality. F1BB Mini Bernedoodles retain the gentle, goofy, and deeply affectionate nature of a Berner, paired with the Poodle’s sharp intelligence, eagerness to please, and trainability. Typically weighing between 15–18 pounds when fully grown, their compact size fits effortlessly into any loving home.",
+        price: "$2150 + tax ($300 due at reservation)",
+        puppies: [
+            { name: "Gizmo", gender: "Boy", status: "Available" },
+            { name: "Max", gender: "Boy", status: "Available" },
+            { name: "Vixen", gender: "Girl", status: "Available" }
+        ],
+        thumbnail: "assets/Listings/ItsAWonderfulLife/vixen1.png",
+        media: [
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/gizmo1.mp4", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo1.png", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo2.png", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo3.png", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo4.png", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo5.png", label: "Gizmo (Boy)" },
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/max1.mp4", label: "Max (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max1.png", label: "Max (Boy)" },
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/max2.mp4", label: "Max (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max2.png", label: "Max (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max3.png", label: "Max (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max4.png", label: "Max (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max5.png", label: "Max (Boy)" },
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/vixen1.mp4", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen1.png", label: "Vixen (Girl)" },
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/vixen2.mp4", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen2.png", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen3.png", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen4.png", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen5.png", label: "Vixen (Girl)" }
         ],
         updates: []
     }
@@ -506,4 +607,5 @@ const HAPPY_TAILS = [
         message: "My son is a diabetic. He had a severe seizure and our standard Goldendoodle Luffy...signaled. He has had no training, prior to this event...He has now had alert training and is a certified seizure alert dog...Unfortunately my son had a large seizure and Luffy alerted and we were able to get him to the hospital. Luffy stayed by his side...and alerted before the machines did...Luffy is our perfect pup , we love him so much ."
     }
 ];
+
 
