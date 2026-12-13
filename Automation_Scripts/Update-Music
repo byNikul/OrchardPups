@@ -1,0 +1,12 @@
+# How to Use: Update Music Script
+
+This script scans `assets/music/` for audio files (`.mp3`, `.wav`, `.m4a`, `.ogg`) and updates `assets/music/tracks.js` so video playback randomly selects from all tracks in the folder.
+
+## Instructions
+
+1. Drop any new background music files into `assets/music/`.
+2. Open **PowerShell** and navigate to your `OrchardPups` folder.
+3. Run:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\Automation_Scripts\Update-Music.ps1
+   ```

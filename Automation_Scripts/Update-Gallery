@@ -1,0 +1,11 @@
+# How to Use: Update Gallery Script
+
+Scans `assets/HappyTails/GeneralGallery/` and updates `manifest.js` so the Gallery page loads instantly with zero 404 requests.
+
+## Instructions
+
+1. Drop or remove photos in `assets/HappyTails/GeneralGallery/`.
+2. Open **PowerShell** in your `OrchardPups` folder and run:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\Automation_Scripts\Update-Gallery.ps1
+   ```

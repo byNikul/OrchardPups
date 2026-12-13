@@ -75,14 +75,27 @@ document.addEventListener('DOMContentLoaded', async () => {
 // ============================================================
 //  DYNAMIC DIRECTORY LOADING
 // ============================================================
+function shuffleArray(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+}
+
 async function initGalleryData() {
+    if (Array.isArray(window.ORCHARD_GALLERY_IMAGES) && window.ORCHARD_GALLERY_IMAGES.length > 0) {
+        GALLERY_IMAGES = shuffleArray([...window.ORCHARD_GALLERY_IMAGES]);
+        return;
+    }
+
     try {
         // Attempt to fetch directory index (works natively on Live Server and some hosts)
         const response = await fetch('assets/HappyTails/GeneralGallery/');
         if (response.ok) {
             const text = await response.text();
             // Scrape the HTML for image links
-            const matches = text.match(/href="([^"]+\.(jpg|jpeg|png))"/gi);
+            const matches = text.match(/href="([^"]+\.(jpg|jpeg|png|webp))"/gi);
             if (matches) {
                 const uniqueFiles = new Set();
                 matches.forEach(m => {
@@ -90,13 +103,7 @@ async function initGalleryData() {
                     uniqueFiles.add('assets/HappyTails/GeneralGallery/' + decodeURIComponent(file));
                 });
                 
-                GALLERY_IMAGES = Array.from(uniqueFiles);
-                
-                // Shuffle the images for a random display order
-                for (let i = GALLERY_IMAGES.length - 1; i > 0; i--) {
-                    const j = Math.floor(Math.random() * (i + 1));
-                    [GALLERY_IMAGES[i], GALLERY_IMAGES[j]] = [GALLERY_IMAGES[j], GALLERY_IMAGES[i]];
-                }
+                GALLERY_IMAGES = shuffleArray(Array.from(uniqueFiles));
                 
                 if (GALLERY_IMAGES.length > 0) {
                     console.log(`Successfully loaded ${GALLERY_IMAGES.length} images directly from directory!`);
@@ -114,11 +121,7 @@ async function initGalleryData() {
         GALLERY_IMAGES.push(`assets/HappyTails/GeneralGallery/${i}.jpg`);
     }
     
-    // Shuffle the fallback array too
-    for (let i = GALLERY_IMAGES.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [GALLERY_IMAGES[i], GALLERY_IMAGES[j]] = [GALLERY_IMAGES[j], GALLERY_IMAGES[i]];
-    }
+    shuffleArray(GALLERY_IMAGES);
 }
 
 // ============================================================
