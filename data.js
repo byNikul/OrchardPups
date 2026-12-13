@@ -113,10 +113,10 @@ const LITTERS = [
         description: "We are overjoyed to introduce our long-awaited Silent Night litter! Born on October 17, 2026, these precious little ones are already stealing our hearts. Raised with endless love, sweet cuddles, and hands-on attention, this litter is being nurtured to have the wonderful temperament, intelligence, and affectionate nature Goldendoodles are famous for.<br><br>Whether you are looking for a playful adventure buddy or a gentle lap snuggler, these smart and sweet puppies are sure to bring boundless joy into your home.<br><br>🐶 <strong>Parents & Genetics:</strong><br>• <strong>Mom:</strong> Cinnamon — F1B Mini Goldendoodle (18 lbs)<br>• <strong>Dad:</strong> Blazer — Mini Poodle (12 lbs)<br>• <strong>Generation:</strong> F1BB Mini Goldendoodles<br>• <strong>Estimated Adult Weight:</strong> Under 18 lbs — the perfect compact size!<br><br>✨ <strong>Coat & Look Highlights:</strong><br>• <strong>Coat Types:</strong> Beautiful wavy to curly coats that are super soft to the touch.<br>• <strong>Teddy Bear Look:</strong> Genetics show these puppies are positive for facial furnishings, meaning they are highly likely to display that irresistible, classic \"Teddy Bear\" coat with cute fluffy beards and eyebrows!<br>• <strong>Low-to-No Shedding:</strong> As F1BB Mini Goldendoodles, they inherit a higher percentage of Poodle traits, making their coats ideal for those looking for low-allergen and low-shedding companions.<br><br>📅 <strong>Important Dates:</strong><br>• <strong>Birth Date:</strong> October 17, 2026<br>• <strong>Ready for Forever Homes:</strong> ~December 12, 2026 (Just in time to celebrate the holiday season!)<br><br>💕 <strong>What to Expect:</strong><br>We love sharing the journey with our adoptive families! You can look forward to frequent updates, photos, and videos as they grow, open their eyes, take their first steps, and show off their unique little personalities.",
         price: "$2200 + tax ($300 due at reservation)",
         puppies: [
-            { name: "Frosty", gender: "Boy", status: "reserved by Vanessa" },
+            { name: "Frosty", gender: "Boy", status: "Reserved by Vanessa" },
             { name: "Holly", gender: "Girl", status: "Available" },
             { name: "Noel", gender: "Girl", status: "Available" },
-            { name: "Star", gender: "Girl", status: "reserved by Kristinia" },
+            { name: "Star", gender: "Girl", status: "Reserved by Kristinia" },
             { name: "Virginia", gender: "Girl", status: "Available" },
             { name: "Elsa", gender: "Girl", status: "Available" }
         ],
@@ -209,11 +209,11 @@ const LITTERS = [
         price: "$1600 + tax ($300 due at reservation)",
         puppies: [
             { name: "Willie", gender: "Boy", status: "Available" },
-            { name: "Sweetheart", gender: "Girl", status: "reserved by Jared" },
+            { name: "Sweetheart", gender: "Girl", status: "Reserved by Jared" },
             { name: "Jenny", gender: "Girl", status: "Available" },
             { name: "Tulip", gender: "Girl", status: "Available" },
             { name: "Harry", gender: "Boy", status: "Available" },
-            { name: "Sally", gender: "Girl", status: "Available" },
+            { name: "Sally", gender: "Girl", status: "Reserved" },
             { name: "Beans", gender: "Boy", status: "Available" },
             { name: "Oliver", gender: "Boy", status: "Available" }
         ],
@@ -419,8 +419,8 @@ const LITTERS = [
         price: "$1950 + tax ($300 due at reservation)",
         puppies: [
             { name: "Linus", gender: "Boy", status: "Available" },
-            { name: "Dasher", gender: "Boy", status: "Available" },
-            { name: "Cookie", gender: "Girl", status: "Available" }
+            { name: "Dasher", gender: "Boy", status: "Reserved by Jess" },
+            { name: "Cookie", gender: "Girl", status: "Reserved by Cheryl" }
         ],
         thumbnail: "assets/Listings/UpOnTheRooftop/thumbnail.png",
         media: [
