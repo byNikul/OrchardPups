@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                 <li class="puppy-row ${hasPhotos ? 'is-clickable' : ''}" ${hasPhotos ? `data-puppy="${p.name}" title="View ${p.name}'s photos"` : ''}>
                                     <div class="puppy-row-main">
                                         <span class="puppy-name">🐾 <strong>${p.name}</strong> <span class="puppy-gender">(${p.gender})</span></span>
-                                        ${hasPhotos ? `<span class="puppy-view-tag"><i class="fa-solid fa-images"></i> Photos</span>` : ''}
+                                        ${hasPhotos ? `<span class="puppy-view-tag" aria-label="View ${p.name}'s photos"><i class="fa-solid fa-images"></i><span class="puppy-view-label"> Photos</span></span>` : ''}
                                     </div>
                                     <span class="puppy-status-pill ${getPuppyStatusClass(p.status)}">${p.status}</span>
                                 </li>

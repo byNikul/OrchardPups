@@ -585,12 +585,57 @@
     }
 
     .description-box {
-        padding: 25px;
+        padding: 20px 16px;
         border-radius: 24px;
     }
 
     .description-box h2 {
         font-size: 1.5rem;
+    }
+
+    .description-box li.puppy-row {
+        flex-wrap: nowrap;
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    .puppy-row-main {
+        min-width: 0;
+        flex: 1;
+        flex-wrap: nowrap;
+        gap: 6px;
+    }
+
+    .puppy-name {
+        font-size: 0.85rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .puppy-gender {
+        font-size: 0.76rem;
+    }
+
+    .puppy-view-tag {
+        padding: 4px 7px;
+        font-size: 0.75rem;
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .puppy-view-label {
+        display: none;
+    }
+
+    .puppy-status-pill {
+        font-size: 0.72rem;
+        padding: 4px 9px;
+        flex-shrink: 0;
+        max-width: 48%;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     /* Mobile Header on Detail Page */
