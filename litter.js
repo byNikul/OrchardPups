@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 🎵 Playful background music — auto-mutes original video audio and picks a random local track
     const BG_MUSIC_TRACKS = (Array.isArray(window.ORCHARD_MUSIC_TRACKS) && window.ORCHARD_MUSIC_TRACKS.length > 0)
         ? window.ORCHARD_MUSIC_TRACKS
-        : ['assets/music/playful-puppies.mp3'];
+        : ['assets/music/music1.mp3'];
     const bgMusic = new Audio();
     bgMusic.preload = 'none';
     bgMusic.loop = true;

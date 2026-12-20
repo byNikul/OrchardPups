@@ -98,8 +98,7 @@ const LITTERS = [
     //             { type: "image", src: "assets/Listings/FestivalOfLights/holly5.jpg", label: "Holly (Girl)" },
     //             { type: "video", src: "assets/Listings/FestivalOfLights/jack1.mp4", label: "Jack (Boy)" },
     //             { type: "image", src: "assets/Listings/FestivalOfLights/jack5.jpg", label: "Jack (Boy)" }
-    //         ],
-    //         updates: []
+    //         ]
     //     },
 
     {
@@ -190,10 +189,6 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/SilentNight/star2.jpg", label: "Star (Girl)" },
             { type: "video", src: "assets/Listings/SilentNight/virginia2.mp4", label: "Virginia (Girl)" },
             { type: "image", src: "assets/Listings/SilentNight/virginia3.jpg", label: "Virginia (Girl)" }
-        ],
-        updates: [
-            { date: "October 17, 2026", text: "Silent Night Litter has arrived!" },
-            { date: "October 23, 2026", text: "Litter Available to Reserve!" }
         ]
     },
 
@@ -284,8 +279,7 @@ const LITTERS = [
     //             { type: "image", src: "assets/Listings/SugarSpice/tulip3.jpg", label: "Tulip (Girl)" },
     //             { type: "image", src: "assets/Listings/SugarSpice/tulip4.jpg", label: "Tulip (Girl)" },
     //             { type: "image", src: "assets/Listings/SugarSpice/willie.jpg", label: "Willie (Boy)" }
-    //         ],
-    //         updates: []
+    //         ]
     //     },
 
     //     {
@@ -349,8 +343,7 @@ const LITTERS = [
     //             { type: "image", src: "assets/Listings/BabyItsColdOutside/nick1.jpg", label: "Nick (Boy)" },
     //             { type: "image", src: "assets/Listings/BabyItsColdOutside/nick2.jpg", label: "Nick (Boy)" },
     //             { type: "image", src: "assets/Listings/BabyItsColdOutside/thumbnail.jpg", label: "Baby It's Cold Outside Litter" }
-    //         ],
-    //         updates: []
+    //         ]
     //     },
 
     {
@@ -364,7 +357,7 @@ const LITTERS = [
         description: "<strong>Red Velvet — Purebred Miniature Poodles</strong><br><br>Josie’s babies are the sweetest babies you will ever meet. They are growing nicely and are just getting ready to start soft food.<br><br>Ranked near the very top of canine intelligence, they learn commands, tricks, and routines with remarkable speed. The miniature poodle is one of the smartest dogs in the world! When you have one in your family, they will be your furry little person with 4 legs—loving, endearing, and very loyal. Some people also enjoy the lowest shedding possible; this bonus is great for allergy concerns.<br><br>Prior to going home, you will enjoy FaceTime sessions and many sweet updates. I am able to groom your puppy with the first poodle style, or keep a Teddy Bear look.<br><br><em>* Can delay pickup until 12/23/26.<br>* These are pet homes only, no breeding rights.</em>",
         price: "$1650 + tax ($300 due at reservation)",
         puppies: [
-            { name: "Rocket", gender: "Boy", status: "Available" },
+            { name: "Rocket", gender: "Boy", status: "Reserved by David" },
             { name: "Davie", gender: "Boy", status: "Available" },
             { name: "Clark", gender: "Boy", status: "Available" },
             { name: "Grace", gender: "Girl", status: "Available" },
@@ -403,8 +396,7 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/RedValvet/redvalvet1.jpg", label: "Red Velvet Litter" },
             { type: "image", src: "assets/Listings/RedValvet/rocket1.jpg", label: "rocket (Boy)" },
             { type: "image", src: "assets/Listings/RedValvet/rocket2.jpg", label: "rocket (Boy)" }
-        ],
-        updates: []
+        ]
     },
 
     {
@@ -444,8 +436,7 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/UpOnTheRooftop/linus4.jpg", label: "Linus (Boy)" },
             { type: "image", src: "assets/Listings/UpOnTheRooftop/linus5.jpg", label: "Linus (Boy)" },
             { type: "image", src: "assets/Listings/UpOnTheRooftop/thumbnail.jpg", label: "Up On The Rooftop Litter" }
-        ],
-        updates: []
+        ]
     },
 
     {
@@ -465,6 +456,11 @@ const LITTERS = [
         ],
         thumbnail: "assets/Listings/ItsAWonderfulLife/vixen1.jpg",
         media: [
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/gizmo2.mp4", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo6.png", label: "Gizmo (Boy)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/max6.png", label: "Max (Boy)" },
+            { type: "video", src: "assets/Listings/ItsAWonderfulLife/vixen3.mp4", label: "Vixen (Girl)" },
+            { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen6.png", label: "Vixen (Girl)" },
             { type: "video", src: "assets/Listings/ItsAWonderfulLife/gizmo1.mp4", label: "Gizmo (Boy)" },
             { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo1.jpg", label: "Gizmo (Boy)" },
             { type: "image", src: "assets/Listings/ItsAWonderfulLife/gizmo2.jpg", label: "Gizmo (Boy)" },
@@ -485,8 +481,78 @@ const LITTERS = [
             { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen3.jpg", label: "Vixen (Girl)" },
             { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen4.jpg", label: "Vixen (Girl)" },
             { type: "image", src: "assets/Listings/ItsAWonderfulLife/vixen5.jpg", label: "Vixen (Girl)" }
+        ]
+    },
+
+    {
+        id: "cocoa-snuggles-2026",
+        litterName: "Cocoa & Snuggles",
+        dob: "December 7, 2026",
+        readyToGoDate: "February 1, 2027",
+        mom: { name: "Truffle", breed: "F1B Mini Goldendoodle", weight: "18lbs" },
+        dad: { name: "Blazer", breed: "Mini Poodle", weight: "12lbs" },
+        breed: "F1BB Mini Goldendoodle",
+        description: "<strong>Cocoa & Snuggles — F1BB Mini Goldendoodles</strong><br><br>Meet the Cocoa & Snuggles F1BB Mini Goldendoodle litter—your next little doodle to keep you cozy and warm! Raised with care from day one, these sweet babies feature wavy to curly teddybear coats and affectionate personalities.<br><br>Early Neurological Stimulation (ENS) has already begun, so each pup is relaxed, confident, and comfortable with gentle handling. As your puppy grows toward go-home day, we’ll send sweet photo and video updates so you can watch every milestone. Ready for snuggles, adventures, and endless tail wags? Reserve your spot today and bring home your new best friend!",
+        price: "$2150 + tax ($300 due at reservation)",
+        puppies: [
+            { name: "Dasher", gender: "Boy", status: "Available" },
+            { name: "Bono", gender: "Boy", status: "Available" },
+            { name: "Kringle", gender: "Boy", status: "Available" },
+            { name: "Bells", gender: "Girl", status: "Available" },
+            { name: "Cher", gender: "Girl", status: "Available" }
         ],
-        updates: []
+        thumbnail: "assets/Listings/CocoaAndSnuggles/thumbnail.png",
+        media: [
+            { type: "video", src: "assets/Listings/CocoaAndSnuggles/bells1.mp4", label: "Bells (Girl)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/bells1.png", label: "Bells (Girl)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/bells2.png", label: "Bells (Girl)" },
+            { type: "video", src: "assets/Listings/CocoaAndSnuggles/bono1.mp4", label: "Bono (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/bono1.png", label: "Bono (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/bono2.png", label: "Bono (Boy)" },
+            { type: "video", src: "assets/Listings/CocoaAndSnuggles/cher1.mp4", label: "Cher (Girl)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/cher1.png", label: "Cher (Girl)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/cher2.png", label: "Cher (Girl)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/cocoaandsnuggles1.png", label: "Cocoa & Snuggles Litter" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/cocoaandsnuggles2.png", label: "Cocoa & Snuggles Litter" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/cocoaandsnuggles3.png", label: "Cocoa & Snuggles Litter" },
+            { type: "video", src: "assets/Listings/CocoaAndSnuggles/dasher1.mp4", label: "Dasher (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/dasher1.png", label: "Dasher (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/dasher2.png", label: "Dasher (Boy)" },
+            { type: "video", src: "assets/Listings/CocoaAndSnuggles/kringle1.mp4", label: "Kringle (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/kringle1.png", label: "Kringle (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/kringle2.png", label: "Kringle (Boy)" },
+            { type: "image", src: "assets/Listings/CocoaAndSnuggles/thumbnail.png", label: "Cocoa & Snuggles Litter" }
+        ]
+    },
+
+    {
+        id: "besties-4-ever-2026",
+        litterName: "Besties 4-ever!",
+        dob: "December 4, 2026",
+        readyToGoDate: "February 5, 2027",
+        mom: { name: "Violet", breed: "F1 Mini Goldendoodle", weight: "45lbs" },
+        dad: { name: "Kandu", breed: "Mini Poodle", weight: "23lbs" },
+        breed: "F1B Mini Goldendoodle",
+        description: "<strong>Besties 4-ever! — F1B Mini Goldendoodles</strong><br><br>Meet our adorable Besties 4-ever! litter, born on December 4, 2026! With mom Violet (an F1 Mini Goldendoodle weighing 45 lbs) and dad Kandu (a Mini Poodle weighing 23 lbs), these precious F1B Mini Goldendoodles are a <strong>larger mini</strong> size—bringing the best of both worlds for families who want a sturdy, affectionate companion without the full standard size.<br><br>These sweet boys feature a slightly calmer, easygoing temperament and love joining in on longer walks, outdoor adventures, and cozy evenings on the couch. Backcrossed with a Poodle, F1B Mini Goldendoodles are known for their low-shedding, allergy-friendly wavy to curly coats, sharp intelligence, and eager-to-please nature.<br><br>Raised in our home with daily socialization and Early Neurological Stimulation (ENS), Rusty, Ollie, and Cosmo are ready to become your loyal best friends forever!",
+        price: "$2150 + tax ($300 due at reservation)",
+        puppies: [
+            { name: "Rusty", gender: "Boy", status: "Available" },
+            { name: "Ollie", gender: "Boy", status: "Available" },
+            { name: "Cosmo", gender: "Boy", status: "Available" }
+        ],
+        thumbnail: "assets/Listings/Besties4ever/thumbnail.png",
+        media: [
+            { type: "video", src: "assets/Listings/Besties4ever/cosmo1.mp4", label: "Cosmo (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/cosmo1.png", label: "Cosmo (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/cosmo2.png", label: "Cosmo (Boy)" },
+            { type: "video", src: "assets/Listings/Besties4ever/ollie1.mp4", label: "Ollie (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/ollie1.png", label: "Ollie (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/ollie2.png", label: "Ollie (Boy)" },
+            { type: "video", src: "assets/Listings/Besties4ever/rusty1.mp4", label: "Rusty (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/rusty1.png", label: "Rusty (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/rusty2.png", label: "Rusty (Boy)" },
+            { type: "image", src: "assets/Listings/Besties4ever/thumbnail.png", label: "Besties 4-ever! Litter" }
+        ]
     }
 ];
 
@@ -607,5 +673,6 @@ const HAPPY_TAILS = [
         message: "My son is a diabetic. He had a severe seizure and our standard Goldendoodle Luffy...signaled. He has had no training, prior to this event...He has now had alert training and is a certified seizure alert dog...Unfortunately my son had a large seizure and Luffy alerted and we were able to get him to the hospital. Luffy stayed by his side...and alerted before the machines did...Luffy is our perfect pup , we love him so much ."
     }
 ];
+
 
 
