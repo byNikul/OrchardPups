@@ -321,7 +321,7 @@ const LITTERS = [
         description: "<strong>It's a Wonderful Life — F1BB Mini Bernedoodles</strong><br><br>F1BB Mini Bernedoodle puppies—created by breeding an F1B Bernedoodle back to a Miniature Poodle—offer the ultimate blend of teddy-bear charm, compact size, and allergy-friendly genetics. With roughly 87.5% Poodle heritage, they boast ultra-low-shedding, plush, curly-to-wavy coats that make them a dream choice for allergy-sensitive households.<br><br>Don’t let the higher Poodle percentage fool you into thinking they lack that beloved Bernese Mountain Dog personality. F1BB Mini Bernedoodles retain the gentle, goofy, and deeply affectionate nature of a Berner, paired with the Poodle’s sharp intelligence, eagerness to please, and trainability. Typically weighing between 15–18 pounds when fully grown, their compact size fits effortlessly into any loving home.",
         price: "$2150 + tax ($300 due at reservation)",
         puppies: [
-            { name: "Gizmo", gender: "Boy", status: "Available" },
+            { name: "Gizmo", gender: "Boy", status: "Found forever home" },
             { name: "Max", gender: "Boy", status: "Available" },
             { name: "Vixen", gender: "Girl", status: "Available" }
         ],
