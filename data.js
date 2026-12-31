@@ -18,7 +18,7 @@ const LITTERS = [
             { name: "Frosty", gender: "Boy", status: "Reserved by Vanessa" },
             { name: "Holly", gender: "Girl", status: "Found Family" },
             { name: "Noel", gender: "Girl", status: "Available" },
-            { name: "Star", gender: "Girl", status: "Available" },
+            { name: "Star", gender: "Girl", status: "Found Forever Home" },
             { name: "Virginia", gender: "Girl", status: "Reserved" },
             { name: "Elsa", gender: "Girl", status: "Available" }
         ],
